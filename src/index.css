@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --canvas-paper: #f6f1e7;
+    --surface-linen: #efe8da;
+    --ink-slate: #1c1917;
+    --ink-muted: #57534e;
+    --slate-deep: #181614;
+    --slate-card: #221f1c;
+    --ishtar-blue: #1d4e7a;
+    --saffron-gold: #b5761f;
+    --saffron-bright: #d49b38;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--canvas-paper);
+    color: var(--ink-slate);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Fraunces', Georgia, serif;
+    text-wrap: balance;
+  }
+}
+
+.font-display {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.font-sans-body {
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle Mesopotamian dotted leader for printed Speisekarte feel */
+.menu-leader {
+  background-image: radial-gradient(circle, rgba(28, 25, 23, 0.25) 1px, transparent 1px);
+  background-position: bottom;
+  background-size: 6px 1px;
+  background-repeat: repeat-x;
+}
+
+/* Subtle woven paper texture overlay */
+.paper-grain {
+  background-image: radial-gradient(rgba(28, 25, 23, 0.035) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+/* Hide scrollbars cleanly on horizontal tab strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

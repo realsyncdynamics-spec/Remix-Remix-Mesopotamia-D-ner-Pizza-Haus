@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Mesopotamia Döner \u0026 Pizza Haus",
+  "description": "Mesopotamia Döner \u0026 Pizza Haus in Neuhaus am Rennweg – Täglich frischer Döner Kebab, knusprige Steinofen-Pizza, Dürüm, hausgemachte Soßen und Spezialitäten an der Sonneberger Straße 28.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
